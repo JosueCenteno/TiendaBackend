@@ -21,4 +21,7 @@ app.use('/api/suppliers', require('./routes/supplierRoutes'));
 app.use('/api/purchases', require('./routes/purchaseRoutes'));
 app.use('/api/sales', require('./routes/saleRoutes'));
 app.use('/api/payments', require('./routes/paymentRoutes'));
+ 
+
+
 
